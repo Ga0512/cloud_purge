@@ -3,7 +3,7 @@ import numpy as np
 import rasterio
 from glob import glob
 
-INPUT_FOLDER = "../mosaico_nuvens"
+INPUT_FOLDER = "../corredor"
 OUTPUT_FOLDER = "../mosaico_nuvens_correct"
 PERCENT_LOW = 2
 PERCENT_HIGH = 98
